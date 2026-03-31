@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+    <title>Gerador de Lista de Compras</title>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Minha Lista de Compras</h1>
+    </header>
+
+    <section class="container">
+        <div class="caixa-lista">
+            <form id="formLista">
+                <input type="text" id="itemInput" placeholder="Adicionar novo item..." required />
+                <button class="add" type="submit">Adicionar</button>
+            </form>
+
+            <ul id="listaDeCompras">
+                <!-- Itens aparecerão aqui -->
+            </ul>
+
+        <!--
+            <form id="formLista">
+                <input type="number" id="valorInput" placeholder="Valor (R$)" step="0.01" min="0" />
+            </form>
+            -->
+
+            <button class="limpar" id="limparLista">Limpar Lista</button>
+            <div id="alertaModal" class="modal">
+                <div class="modal-content">
+                    <p>Deseja realmente limpar toda a lista?</p>
+                    <div class="botoes">
+                        <button id="confirmar">Sim</button>
+                        <button id="cancelar">Não</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section class="total">
+        <!-- ... formulário e lista ... -->
+
+        <p><strong>Total de sua compra: R$ <span id="totalCompra">0.00</span></strong></p>
+    </section>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>
